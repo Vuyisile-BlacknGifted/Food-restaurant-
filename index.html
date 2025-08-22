@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savanna Grill - Premium South African Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header id="main-header">
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo"><a href="#">SAVANNA <span style="color: var(--color-dark-gray);">GRILL</span></a></h1>
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#" class="open-detailed-menu-btn">Menu</a></li>
+                    <li><a href="#story">Story</a></li>
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+                <div class="hamburger-menu">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <h1>THE TASTE OF <span style="color: #D4AF37;">SOUTHERN AFRICA</span></h1>
+                <p>A culinary journey through the Rainbow Nation</p>
+                <a href="#" class="btn btn-primary open-detailed-menu-btn">Explore Our Menu</a>
+            </div>
+            <video autoplay muted loop playsinline id="hero-video">
+                <source src="images/Food.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <!-- Signature Dishes Section -->
+        <section id="signature-dishes" class="section">
+            <div class="container">
+                <h2 class="section-title">Our Signature Heritage</h2>
+                <div class="slideshow-container">
+                    <div class="menu-slides">
+                        <div class="dish-grid slide-active">
+                            <div class="dish-card">
+                                <img src="images/Cape Malay Bobotie.jpg" alt="Cape Malay Bobotie">
+                                <div class="card-content">
+                                    <h3>Cape Malay Bobotie</h3>
+                                    <p>A fragrant and flavorful dish of spiced minced meat baked with an egg-based topping.</p>
+                                    <span class="price">R 180</span>
+                                </div>
+                            </div>
+                            <div class="dish-card">
+                                <img src="images/Karoo Lamb Chops.jpg" alt="Karoo Lamb Chops">
+                                <div class="card-content">
+                                    <h3>Karoo Lamb Chops</h3>
+                                    <p>Tender lamb chops grilled to perfection, a true taste of the South African Karoo.</p>
+                                    <span class="price">R 250</span>
+                                </div>
+                            </div>
+                            <div class="dish-card">
+                                <img src="images/Malva Pudding.jpg" alt="Malva Pudding">
+                                <div class="card-content">
+                                    <h3>Malva Pudding</h3>
+                                    <p>A traditional sweet and sticky Cape Dutch dessert, served warm with custard.</p>
+                                    <span class="price">R 95</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-grid">
+                            <div class="dish-card">
+                                <img src="images/Boerewors Roll.jpg" alt="Boerewors Roll">
+                                <div class="card-content">
+                                    <h3>Boerewors Roll</h3>
+                                    <p>South African farmer's sausage in a roll with relish, a classic street food.</p>
+                                    <span class="price">R 75</span>
+                                </div>
+                            </div>
+                            <div class="dish-card">
+                                <img src="images/Chakalaka & Pap.jpg" alt="Chakalaka & Pap">
+                                <div class="card-content">
+                                    <h3>Chakalaka & Pap</h3>
+                                    <p>Spicy vegetable relish served with a traditional maize porridge.</p>
+                                    <span class="price">R 120</span>
+                                </div>
+                            </div>
+                            <div class="dish-card">
+                                <img src="images/potjiekos.jpg" alt="Potjiekos">
+                                <div class="card-content">
+                                    <h3>Potjiekos</h3>
+                                    <p>Traditional South African stew, slow-cooked in a three-legged cast-iron pot.</p>
+                                    <span class="price">R 220</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slideshow controls -->
+                    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                    <div style="text-align:center">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Story Section -->
+        <section id="story" class="section">
+            <div class="container">
+                <h2 class="section-title">Our Story</h2>
+                <div class="story-content">
+                    <div class="story-image">
+                        <img src="images/interior.jpg" alt="Restaurant Interior">
+                    </div>
+                    <div class="story-text-container glassmorphism">
+                        <h3>A Blend of Tradition and Modernity</h3>
+                        <p>At Savanna, we believe in honoring the rich culinary traditions of South Africa while embracing modern techniques. Our chefs, inspired by the diverse cultures of the Rainbow Nation, craft each dish with passion and precision. We source fresh, local ingredients to bring you an authentic taste of our heritage, reimagined for the contemporary palate.</p>
+                        <p>Our journey began with a dream to create a space where food tells a story, where every meal is an experience, and where guests feel the warmth and hospitality synonymous with South Africa. From the bustling streets of Cape Town to the serene landscapes of the Karoo, our menu reflects the vibrant tapestry of our country's flavors.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Detailed Menu Overlay -->
+    <div id="detailedMenuOverlay" class="menu-overlay">
+        <div class="menu-overlay-content glassmorphism">
+            <span class="close-btn">&times;</span>
+            <h2 class="section-title">Our Full Culinary Experience</h2>
+            <div class="menu-categories">
+                <button class="menu-category-btn active" data-category="meals">Meals</button>
+                <button class="menu-category-btn" data-category="drinks">Drinks</button>
+                <button class="menu-category-btn" data-category="wines">Wines</button>
+            </div>
+
+            <div class="full-menu-items">
+                <!-- Meals Section -->
+                <div id="mealsMenu" class="menu-category active">
+                    <div class="menu-item-grid">
+                        <div class="menu-item-detail glassmorphism">
+                            <img src="images/cape_malay_bobotie.jpg" alt="Cape Malay Bobotie">
+                            <div class="item-info">
+                                <h3>Cape Malay Bobotie</h3>
+                                <p>A fragrant and flavorful dish of spiced minced meat baked with an egg-based topping. Served with yellow rice and sambal.</p>
+                                <span class="price">R 180</span>
+                            </div>
+                        </div>
+                        <div class="menu-item-detail glassmorphism">
+                            <img src="images/karoo_lamb_chops.jpg" alt="Karoo Lamb Chops">
+                            <div class="item-info">
+                                <h3>Karoo Lamb Chops</h3>
+                                <p>Tender lamb chops grilled to perfection, seasoned with traditional Karoo herbs. Served with roasted vegetables.</p>
+                                <span class="price">R 250</span>
+                            </div>
+                        </div>
+                        <div class="menu-item-detail glassmorphism">
+                            <img src="images/potjiekos.jpg" alt="Potjiekos">
+                            <div class="item-info">
+                                <h3>Authentic Potjiekos</h3>
+                                <p>A hearty, slow-cooked stew prepared in a traditional three-legged cast-iron pot. Changes daily based on fresh ingredients.</p>
+                                <span class="price">R 220</span>
+                            </div>
+                        </div>
+                        <div class="menu-item-detail glassmorphism">
+                            <img src="images/boerewors_roll.jpg" alt="Boerewors Roll">
+                            <div class="item-info">
+                                <h3>Gourmet Boerewors Roll</h3>
+                                <p>Our signature farmer's sausage, grilled and served in a fresh roll with caramelized onions and homemade relish.</p>
+                                <span class="price">R 75</span>
+                            </div>
+                        </div>
+                        <div class="menu-item-detail glassmorphism">
+                            <img src="images/chakalaka_pap.jpg" alt="Chakalaka & Pap">
+                            <div class="item-info">
+                                <h3>Chakalaka & Pap Platter</h3>
+                                <p>Spicy vegetable relish served with a generous portion of creamy maize porridge, a true South African comfort food.</p>
+                                <span class="price">R 120</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks Section -->
+                <div id="drinksMenu" class="menu-category">
+                    <div class="menu-item-grid">
+                        <div class="menu-item-detail glassmorphism">
+                            <img src="images/rooibos_iced_tea.jpg" alt="Rooibos Iced Tea">
+                            <div class="item-info">
+                                <h3>Signature Rooibos Iced Tea</h3>
+                                <p>Refreshing, naturally caffeine-free rooibos tea, brewed with fresh mint and a hint of citrus.</p>
+                                <span class="price">R 45</span>
+                            </div>
+                        </div>
+                        <div class="menu-item-detail glassmorphism">
+                            <img src="images/amarula_cream.jpg" alt="Amarula Cream Liqueur">
+                            <div class="item-info">
+                                <h3>Amarula Cream Liqueur</h3>
+                                <p>A smooth and rich South African cream liqueur made from the marula fruit. Served over ice.</p>
+                                <span class="price">R 70</span>
+                            </div>
+                        </div>
+                        <div class="menu-item-detail glassmorphism">
+                            <img src="images/craft_beer.jpg" alt="Local Craft Beer">
+                            <div class="item-info">
+                                <h3>Selection of Local Craft Beers</h3>
+                                <p>Curated selection of premium South African craft beers. Ask your server for today's specials.</p>
+                                <span class="price">R 60</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wines Section -->
+                <div id="winesMenu" class="menu-category">
+                    <div class="menu-item-grid">
+                        <div class="menu-item-detail glassmorphism">
+                            <img src="images/pinotage_wine.jpg" alt="Pinotage Wine">
+                            <div class="item-info">
+                                <h3>Stellenbosch Pinotage (Glass/Bottle)</h3>
+                                <p>A full-bodied red wine, a signature South African varietal, with notes of berries and smoke.</p>
+                                <span class="price">R 80 / R 350</span>
+                            </div>
+                        </div>
+                        <div class="menu-item-detail glassmorphism">
+                            <img src="images/sauvignon_blanc.jpg" alt="Sauvignon Blanc">
+                            <div class="item-info">
+                                <h3>Franschhoek Sauvignon Blanc (Glass/Bottle)</h3>
+                                <p>Crisp and refreshing white wine with tropical fruit flavors, ideal with our seafood dishes.</p>
+                                <span class="price">R 75 / R 320</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>SAVANNA Grill</h3>
+                </div>
+                <div class="footer-info">
+                    <p>123 Ocean Drive, Waterfront, Cape Town</p>
+                    <p>+27 21 555 1234</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2024 Savanna. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<button id="backToTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
